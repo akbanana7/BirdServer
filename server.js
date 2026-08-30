@@ -9,7 +9,7 @@ let up = true;
 app.get("/ping", (req, res) => {
   if (up) {
     res.status(200).send("pong");
-    console.log("Received ping, responded with pong");
+    console.log("Received ping, chucked a pong");
   } else {
     res.status(503).send("Service Unavailable -- MAINTENANCE");
   }
